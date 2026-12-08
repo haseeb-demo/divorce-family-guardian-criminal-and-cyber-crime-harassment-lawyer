@@ -1,0 +1,9 @@
+# /Divorce, family, guardian ,criminal and cyber crime harassment lawyer/
+
+Canonical Origin: https://haseeb-demo.github.io/divorce-family-guardian-criminal-and-cyber-crime-harassment-lawyer
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/divorce-family-guardian-criminal-and-cyber-crime-harassment-lawyer/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/divorce-family-guardian-criminal-and-cyber-crime-harassment-lawyer/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/divorce-family-guardian-criminal-and-cyber-crime-harassment-lawyer/robots.txt): Crawler rules and permissions.
